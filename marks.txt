@@ -1,0 +1,3 @@
+Maths: 85
+Python: 92
+SQL: 88
